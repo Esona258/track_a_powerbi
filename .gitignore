@@ -1,0 +1,11 @@
+# Power BI
+*.pbix
+
+# Data files (keep repo clean)
+data/raw/
+data/processed/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
